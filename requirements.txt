@@ -1,0 +1,35 @@
+# ============================================================
+# Indic Scene Text VLM Benchmark — Dependencies
+# ============================================================
+#
+# Install everything:   pip install -r requirements.txt
+# Baseline only:        install [core] + [baseline] sections
+# Fine-tuning only:     install [core] + [finetune] sections
+# Max-accuracy only:    install [core] + [finetune] + [maxaccuracy]
+# ============================================================
+
+# --- [core] used by every notebook ---
+torch>=2.1.0
+editdistance
+gdown
+Pillow
+pandas
+numpy
+tqdm
+
+# --- [baseline] Indic_Scene_Text_VLM_Benchmark.ipynb, Gemma4_Indic_Benchmark.ipynb ---
+transformers>=4.45.0
+accelerate
+bitsandbytes
+qwen-vl-utils
+pytesseract
+jiwer
+matplotlib
+seaborn
+
+# --- [finetune] Gemma4_IndicText_Finetune.ipynb, Gemma4_FullData_Finetune_H100.ipynb ---
+unsloth
+
+# --- [maxaccuracy] Gemma4_MaxAccuracy_Pipeline.ipynb ---
+trdg
+albumentations

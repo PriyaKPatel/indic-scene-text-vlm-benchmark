@@ -1,0 +1,39 @@
+# === macOS ===
+.DS_Store
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.python-version
+
+# === Jupyter ===
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# === Datasets (downloaded on Colab/local; never commit) ===
+dataset/
+*.zip
+*.tar
+*.tar.gz
+
+# === Model artifacts (LoRA adapters, full checkpoints) ===
+checkpoints/
+outputs/
+runs/
+wandb/
+lora_adapter/
+adapter_model/
+*.bin
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+
+# === Editor / OS ===
+.vscode/
+.idea/
+*.swp
